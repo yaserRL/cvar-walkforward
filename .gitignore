@@ -1,0 +1,27 @@
+# data: never commit raw or processed data
+data/raw/
+data/processed/
+*.csv
+!results/**/*.csv
+*.xlsx
+*.parquet
+*.pkl
+# models
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+# python / notebooks
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# paper builds
+# paper PDFs: add deliberately with git add -f
+*.aux
+*.log
+*.out
+*.synctex.gz
+# misc
+.DS_Store
+.env
